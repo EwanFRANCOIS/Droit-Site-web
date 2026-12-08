@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>QCM Droit du travail – Séances 4 et 5</title>
+<meta name="claude:search" content="QCM interactif en français pour réviser le test de droit du numérique R3.11, séances 4 et 5 : contrat de travail, CDI, CDD, intérim, clauses, protection du salarié, licenciement, rupture conventionnelle. Deux onglets : questions de cours et cas pratiques, correction immédiate et score.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#F2F5FA;--surface:#fff;--ink:#15223B;--muted:#51607C;--line:#D5DCE8;--hl:#FFE066;--accent:#1F4FD8;--ok:#0F7B4F;--okbg:#DDF3E8;--ko:#B42318;--kobg:#FCE4E1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1424;--surface:#161E33;--ink:#E7ECF7;--muted:#9AA7C2;--line:#27324E;--hl:#5C4E00;--accent:#8FB0FF;--ok:#7BE0B0;--okbg:#12362A;--ko:#FF9B90;--kobg:#401A17;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1424;--surface:#161E33;--ink:#E7ECF7;--muted:#9AA7C2;--line:#27324E;--hl:#5C4E00;--accent:#8FB0FF;--ok:#7BE0B0;--okbg:#12362A;--ko:#FF9B90;--kobg:#401A17;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{padding:2.2rem 1.2rem 1rem;max-width:720px;margin:auto}
+h1{font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.1;margin:0 0 .5rem;font-weight:800;letter-spacing:-.02em}
+header p{margin:0;color:var(--muted)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:.6rem 1.2rem}
+nav div{max-width:720px;margin:auto;display:flex;gap:.5rem}
+nav button{flex:1;font:inherit;font-weight:600;padding:.6rem .5rem;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+nav button[aria-current="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+main{max-width:720px;margin:auto;padding:1rem 1.2rem 4rem}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem}
+.score{font-weight:800;font-size:1.1rem}
+.reset{font:inherit;font-weight:600;border:2px solid var(--accent);color:var(--accent);background:transparent;border-radius:8px;padding:.35rem .8rem;cursor:pointer}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1rem;margin:1rem 0}
+.q{margin:0 0 .7rem;font-weight:600}
+.n{color:var(--muted);font-weight:400;font-size:.9rem}
+.opt{display:block;width:100%;text-align:left;font:inherit;padding:.6rem .8rem;margin:.4rem 0;border:2px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default;opacity:1}
+.opt.good{background:var(--okbg);border-color:var(--ok);color:var(--ink)}
+.opt.bad{background:var(--kobg);border-color:var(--ko);color:var(--ink)}
+.exp{margin:.7rem 0 0;padding:.6rem .8rem;border-left:6px solid var(--hl);background:var(--bg);border-radius:4px}
+.end{background:var(--hl);color:var(--ink);padding:1rem;border-radius:10px;font-weight:600}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<h1>QCM : contrat de travail et protection du salarié</h1>
+<p>Séances 4 et 5. Réponds, vérifie, recommence : les réponses changent d’ordre à chaque tentative.</p>
+</header>
+<nav><div><button id="b-cours" type="button">QCM de cours</button><button id="b-cas" type="button">Cas pratiques</button></div></nav>
+<main><section id="cours"></section><section id="cas" hidden></section></main>
+<script>
+/* Format : q = question, o = options (la 1re est la bonne), e = explication */
+var D={cours:[
+{q:"Quels sont les 3 éléments du contrat de travail ?",o:["Prestation de travail, rémunération, lien de subordination","Écrit, signature, période d’essai","Prestation, rémunération, autonomie","Salaire minimum, préavis, durée déterminée"],e:"Le lien de subordination juridique est ce qui distingue le salarié de l’indépendant."},
+{q:"Une relation présentée comme une prestation indépendante peut-elle devenir un contrat de travail ?",o:["Oui, si les conditions réelles révèlent une subordination","Non, le nom du contrat est définitif","Oui, mais seulement si l’employeur l’accepte","Non, sauf pour les cadres"],e:"C’est la requalification : le juge regarde les conditions réelles, pas le nom du contrat."},
+{q:"Un contrat écrit est-il obligatoire pour un CDI à temps complet ?",o:["Non, sauf si la convention collective l’exige","Oui, toujours","Oui, sinon le contrat est nul","Non, et l’employeur n’a aucune obligation écrite"],e:"Un accord oral suffit, mais l’employeur doit remettre les informations écrites principales (L1221-5-1)."},
+{q:"Quelles informations l’employeur doit-il communiquer par écrit selon L1221-5-1 ?",o:["Identité des parties, lieu de travail, poste, rémunération, durée du travail","Uniquement le salaire","Les clauses de non-concurrence","Le règlement intérieur seulement"],e:"Ces informations peuvent figurer sur un ou plusieurs documents, sans contrat signé."},
+{q:"Dans quel délai le CDD doit-il être transmis au salarié ?",o:["2 jours ouvrables suivant l’embauche","15 jours","1 mois","Le jour de la fin de la période d’essai"],e:"Un retard ne requalifie pas le contrat mais ouvre droit à une indemnité (1 mois de salaire maximum)."},
+{q:"Aucun CDD écrit n’a été établi. Que peut demander le salarié ?",o:["La requalification en CDI","Rien","Une simple indemnité de 1 mois","La nullité du contrat"],e:"Sans écrit, le salarié est en droit de demander la requalification en CDI."},
+{q:"Durée maximale du CDD et nombre de renouvellements, à défaut de disposition conventionnelle ?",o:["18 mois, renouvelable 2 fois en principe","6 mois, renouvelable 1 fois","24 mois, renouvelable 3 fois","12 mois, non renouvelable"],e:"Les accords de branche peuvent encadrer différemment ces limites."},
+{q:"Peut-on rompre un CDD par rupture conventionnelle ?",o:["Non","Oui, comme un CDI","Oui, après 6 mois","Oui, avec l’accord du CSE"],e:"Rupture anticipée possible seulement : accord des deux parties, faute grave, inaptitude constatée par le médecin du travail."},
+{q:"En intérim, quel contrat lie le salarié à l’entreprise de travail temporaire ?",o:["Le contrat de mission","Le contrat de mise à disposition","Un CDD d’usage","Aucun contrat"],e:"Mission : salarié ↔ entreprise de travail temporaire. Mise à disposition : entreprise de travail temporaire ↔ entreprise utilisatrice."},
+{q:"Que sont les jours ouvrables ?",o:["Du lundi au samedi","Du lundi au vendredi","Du lundi au dimanche","Les jours de présence du salarié"],e:"Jours ouvrés : lundi au vendredi."},
+{q:"Période d’essai d’un cadre en CDI : durée initiale maximale / avec renouvellement ?",o:["4 mois / 8 mois","3 mois / 6 mois","2 mois / 4 mois","6 mois / 12 mois"],e:"Ouvriers et employés : 2 / 4. Agents de maîtrise et techniciens : 3 / 6. Cadres : 4 / 8."},
+{q:"Quelle n’est PAS une condition du renouvellement de la période d’essai ?",o:["L’autorisation préalable de la DDETS","Un accord de branche étendu l’autorise","Le contrat le prévoit expressément","Le salarié accepte pendant la période initiale"],e:"Le renouvellement n’est possible qu’une seule fois."},
+{q:"La période d’essai d’un CDD est-elle renouvelable ?",o:["Non, même avec l’accord du salarié","Oui, une fois","Oui, avec l’accord du salarié","Oui, avec l’accord de l’employeur"],e:"Elle n’est pas renouvelable."},
+{q:"Quelle condition est indispensable pour valider une clause de non-concurrence ?",o:["Une contrepartie financière","Une durée illimitée","L’accord du CSE","Une interdiction de tout le secteur d’activité"],e:"5 conditions cumulatives : intérêt légitime, limite dans le temps, limite géographique, adaptée au poste, contrepartie financière."},
+{q:"Que doit respecter une clause de mobilité ?",o:["Une zone géographique définie à l’avance dans le contrat","Une zone que l’employeur choisit au moment de la mutation","Aucune limite géographique","L’accord du salarié à chaque mutation"],e:"L’employeur ne peut pas élargir la zone après la signature."},
+{q:"Que prévoit l’article L1224-1 ?",o:["Le maintien des contrats en cas de modification de la situation juridique de l’employeur","Le licenciement des salariés en cas de vente","La durée du préavis","L’indemnité de licenciement"],e:"Les contrats se poursuivent de plein droit avec le nouvel employeur."},
+{q:"Que prévoit l’article L1132-1 du Code du travail ?",o:["La liste des critères de discrimination interdits","Le calcul de l’indemnité de licenciement","La procédure de rupture conventionnelle","Les durées de période d’essai"],e:"Les différences de traitement doivent reposer sur des critères professionnels et objectifs."},
+{q:"Quelles restrictions aux libertés individuelles sont admises (L1121-1) ?",o:["Celles justifiées par la nature de la tâche et proportionnées au but recherché","Toutes celles voulues par l’employeur","Aucune","Celles prévues par le règlement intérieur, sans limite"],e:"Exemples : uniforme d’hôtesse, interdiction de signe religieux troublant les clients."},
+{q:"Conséquence d’une faute inexcusable de l’employeur ?",o:["Majoration de la rente versée par la Sécurité sociale","Licenciement du salarié","Suppression de l’obligation de sécurité","Amende pour le salarié"],e:"L’employeur avait ou aurait dû avoir conscience du danger. Il rembourse ensuite la caisse."},
+{q:"Alimentation annuelle du CPF et plafond (salarié qualifié) ?",o:["500 € par an, plafonné à 5 000 €","800 € par an, plafonné à 8 000 €","1 000 € par an, plafonné à 10 000 €","200 € par an, plafonné à 2 000 €"],e:"800 € par an et 8 000 € de plafond pour les salariés sans qualification."},
+{q:"Quelle condition doit remplir une démission ?",o:["Une volonté claire, sérieuse et non équivoque","Une lettre recommandée uniquement","L’accord de l’employeur","Un préavis de 2 mois obligatoire"],e:"Pas de démission implicite. Donnée sous la contrainte, elle peut être requalifiée en licenciement."},
+{q:"Quelle faute exige une intention de nuire à l’entreprise ?",o:["La faute lourde","La faute légère","La faute grave","L’inaptitude physique"],e:"Faute grave : rend impossible le maintien du contrat. Faute légère : pas une cause sérieuse."},
+{q:"Quel préavis minimum pour un salarié licencié avec 3 ans d’ancienneté ?",o:["2 mois","1 mois","3 mois","Celui de la convention collective uniquement"],e:"2 ans ou plus : 2 mois. 6 mois à 2 ans : 1 mois. Moins de 6 mois : convention collective."},
+{q:"À partir de quelle ancienneté l’indemnité légale de licenciement est-elle due ?",o:["8 mois ininterrompus","6 mois","1 an","2 ans"],e:"1/4 de mois par année jusqu’à 10 ans, puis 1/3 de mois par année à partir de la 11e."},
+{q:"Quand un PSE est-il obligatoire ?",o:["Plus de 10 licenciements dans une entreprise d’au moins 50 salariés","Dès 2 licenciements","Dans toute entreprise de plus de 10 salariés","Seulement en cas de faute grave"],e:"En cas d’accord, la DREETS valide ; sans accord, elle homologue."},
+{q:"Quels délais pour une rupture conventionnelle individuelle ?",o:["15 jours de rétractation puis homologation par la DDETS sous 15 jours ouvrables","7 jours de rétractation puis 1 mois d’homologation","Aucun délai","30 jours de rétractation, pas d’homologation"],e:"La rupture peut intervenir dès le lendemain de l’homologation."},
+{q:"Quelle allocation perçoit le salarié qui accepte le CSP ?",o:["75 % de son ancien salaire brut","100 % de son ancien salaire","50 % de son ancien salaire","Le SMIC"],e:"Le CSP dure un an maximum et s’accompagne d’une aide à la reconversion."}
+],
+cas:[
+{q:"<b>Plateforme.</b> Un chauffeur « indépendant » ne fixe ni ses horaires ni ses tarifs. Que peut faire le juge ?",o:["Requalifier la relation en contrat de travail","Confirmer le statut d’indépendant","Le requalifier en CDD","Annuler la relation"],e:"Les conditions réelles révèlent une subordination juridique : il obtient les droits du salarié (congés payés, etc.)."},
+{q:"<b>Nicolas et William.</b> Nicolas, cadre, publie des messages vifs critiquant l’entreprise, sans injure, diffamation ni information confidentielle. William le licencie pour atteinte à l’image. Verdict ?",o:["Licenciement sans cause réelle et sérieuse : pas d’abus de la liberté d’expression","Licenciement valable pour faute grave","Licenciement valable pour faute lourde","Nicolas doit démissionner"],e:"La liberté d’expression a pour limite l’abus. Ici, aucun abus : les prud’hommes peuvent proposer la réintégration ou accorder une indemnité (L1235-3)."},
+{q:"<b>Léa.</b> Son contrat prévoit une mobilité en Île-de-France. L’employeur veut la muter à Lyon. Que peut-elle faire ?",o:["Refuser : Lyon est hors de la zone prévue au contrat","Accepter obligatoirement","Refuser seulement si elle a des enfants","Démissionner"],e:"La zone est définie à l’avance et ne peut être élargie. Hors zone, c’est une modification du contrat, qui nécessite l’accord de la salariée."},
+{q:"<b>Karim.</b> 12 ans d’ancienneté, 2 400 € brut par mois, licencié. Indemnité légale ?",o:["7 600 €","6 000 €","8 400 €","9 600 €"],e:"10 × 1/4 = 2,5 mois = 6 000 €. 2 × 1/3 = 0,667 mois = 1 600 €. Total : 7 600 €. Préavis : 2 mois."},
+{q:"<b>CDD en retard.</b> Un CDD est remis au salarié 5 jours après l’embauche. Conséquence ?",o:["Pas de requalification, mais indemnité d’un mois de salaire maximum","Requalification automatique en CDI","Aucune conséquence","Nullité du contrat"],e:"Seule l’absence totale d’écrit permet de demander la requalification en CDI."},
+{q:"<b>Embauche orale.</b> Sofia est embauchée en CDI à temps complet sans aucun document. L’employeur nie l’embauche. Que dire ?",o:["Le contrat existe : elle prouve la relation par ses bulletins de salaire, mails et plannings","Il n’y a pas de contrat sans écrit","Elle doit refaire un contrat écrit","Elle n’a aucun recours"],e:"L’écrit n’est pas obligatoire. Elle saisit les prud’hommes. Sans écrit, les avantages et les tâches exactes sont plus difficiles à prouver."},
+{q:"<b>Période d’essai.</b> Un technicien en CDI a 3 mois d’essai. Son employeur veut la renouveler mais le contrat ne le prévoit pas. Possible ?",o:["Non, le contrat doit prévoir le renouvellement","Oui, jusqu’à 6 mois au total","Oui, avec l’accord du salarié seulement","Oui, avec l’accord de la DDETS"],e:"Il faut 3 conditions : accord de branche étendu, clause prévue au contrat, accord du salarié pendant la période initiale."},
+{q:"<b>Non-concurrence.</b> Un développeur a une clause interdisant tout travail dans l’informatique en France, sans durée ni contrepartie. Validité ?",o:["Invalide : conditions cumulatives non remplies","Valide","Valide si l’employeur le prouve","Valide pendant 6 mois"],e:"Il manque la limite dans le temps, la contrepartie financière et la proportionnalité."},
+{q:"<b>Fautes.</b> (a) Retards occasionnels. (b) Vol de matériel. (c) Destruction volontaire de tout le matériel pour nuire. Qualification dans l’ordre ?",o:["Légère, grave, lourde","Grave, lourde, légère","Légère, lourde, grave","Grave, grave, lourde"],e:"Légère : pas une cause sérieuse. Grave : maintien du contrat impossible. Lourde : intention de nuire."},
+{q:"<b>Réorganisation.</b> Une entreprise de 80 salariés supprime 12 postes pour sauvegarder sa compétitivité. Que faut-il ?",o:["Un PSE, avec consultation du CSE et contrôle de la DREETS","Rien de particulier","Uniquement des lettres de licenciement individuelles","Une rupture conventionnelle collective obligatoire"],e:"Plus de 10 salariés dans une entreprise d’au moins 50 : PSE. Puis proposition de CSP à chaque salarié."},
+{q:"<b>Démission sous la colère.</b> Un salarié dit « je démissionne » après une dispute, puis revient le lendemain. L’employeur considère qu’il a démissionné. Il a…",o:["Tort : la démission doit être claire et non équivoque","Raison : la phrase suffit","Raison si un témoin l’a entendue","Raison si le salarié est en CDD"],e:"S’il avait signé sous la contrainte, il pourrait demander la requalification en licenciement aux torts de l’employeur."},
+{q:"<b>Rachat.</b> Alpha est rachetée par Beta. Beta veut renégocier les salaires de tous. Possible ?",o:["Non : les contrats se poursuivent de plein droit (L1224-1)","Oui, les contrats sont rompus","Oui, avec accord du CSE","Oui, pendant 3 mois"],e:"Rémunération, fonctions et durée du travail restent applicables. Attention : toute vente n’entraîne pas automatiquement un transfert."}
+]};
+var S={};
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function build(k){
+var box=document.getElementById(k),qs=shuf(D[k]),done=0,ok=0;box.innerHTML="";
+var bar=document.createElement("div");bar.className="bar";
+var sc=document.createElement("span");sc.className="score";sc.setAttribute("aria-live","polite");
+var rb=document.createElement("button");rb.className="reset";rb.type="button";rb.textContent="Recommencer";rb.onclick=function(){build(k);window.scrollTo(0,0)};
+bar.appendChild(sc);bar.appendChild(rb);box.appendChild(bar);
+function upd(){sc.textContent="Score : "+ok+" / "+done+"  (sur "+qs.length+")"}
+upd();
+qs.forEach(function(it,i){
+var c=document.createElement("div");c.className="card";
+var p=document.createElement("p");p.className="q";p.innerHTML='<span class="n">'+(i+1)+" / "+qs.length+"</span><br>"+it.q;c.appendChild(p);
+var good=it.o[0],btns=[];
+shuf(it.o).forEach(function(t){
+var b=document.createElement("button");b.type="button";b.className="opt";b.textContent=t;
+b.onclick=function(){
+btns.forEach(function(x){x.disabled=true;if(x.textContent===good){x.className="opt good";x.textContent="✓ "+x.textContent}});
+done++;
+if(t===good)ok++;else{b.className="opt bad";b.textContent="✗ "+t}
+var e=document.createElement("p");e.className="exp";e.textContent=it.e;c.appendChild(e);
+upd();
+if(done===qs.length){var f=document.createElement("p");f.className="end";f.textContent="Terminé : "+ok+" / "+qs.length+". "+(ok===qs.length?"Parfait !":"Clique sur Recommencer pour retravailler les erreurs.");box.appendChild(f)}
+};
+btns.push(b);c.appendChild(b)});
+box.appendChild(c)})}
+function show(){var h=(location.hash||"#cours").slice(1);if(h!=="cas")h="cours";
+["cours","cas"].forEach(function(k){document.getElementById(k).hidden=k!==h;document.getElementById("b-"+k).setAttribute("aria-current",k===h?"true":"false")});
+window.scrollTo(0,0)}
+document.getElementById("b-cours").onclick=function(){location.hash="cours"};
+document.getElementById("b-cas").onclick=function(){location.hash="cas"};
+window.addEventListener("hashchange",show);
+build("cours");build("cas");show();
+</script>
+</body>
+</html>
